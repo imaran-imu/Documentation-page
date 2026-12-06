@@ -253,9 +253,11 @@ margin: 30px;
    
 }
 h1 {
-    font-size: 2.2rem;
+    font-size: 2.9rem;
 }
- 
+ p {
+    font-size: 22px;
+ }
 .image {
    padding: 20px; 
   margin: 4px;
