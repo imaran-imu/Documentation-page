@@ -121,10 +121,10 @@ transition: all 0.2s ease;
 img:hover {
     transform: translateY(-3px) scale(1.1);
 }
-.section-content ol {
+ ol {
     margin: 15px;
 }
-.section-content li {
+ ol {
     padding: 6px;
     margin-left: 28px;
     color: var(--color5);
